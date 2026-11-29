@@ -29,7 +29,7 @@ Profesional con más de 10 años de experiencia en mantenimiento industrial, imp
 ## 📫 Contacto
 
 - **Email:** [jcesar.yanez@outlook.com](mailto:jcesar.yanez@outlook.com)
-- **LinkedIn:** [Tu enlace de LinkedIn aquí]
+- **LinkedIn:** [linkedin.com/in/julio-cesar-yañez-ramirez-69231871]
 - **Ubicación:** Irapuato, Guanajuato, México.
 
 ---
